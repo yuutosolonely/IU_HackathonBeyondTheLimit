@@ -71,7 +71,14 @@ Gồm: bìa "Hồ sơ đăng ký IT Hackathon 2026" (tên đề tài, thành ph�
 - B1 Tổng quan nghiên cứu trong/ngoài nước · B2 Ý tưởng khoa học, tính cấp thiết, tính mới · B3 Kết quả sơ khởi (nếu có) · B4 Tài liệu tham khảo · B5 Kế hoạch & phương pháp (B5.1 mục tiêu, B5.2 các nội dung kèm mục tiêu + phương pháp) · B6 Sản phẩm (VD: 1 model AI, 1 website, 1 app; xóa dòng đỏ/bỏ tô vàng trước khi nộp).
 - Cuối hồ sơ: ngày tháng + chữ ký nhóm trưởng.
 - Gợi ý tên đề tài trong mẫu: "Tối ưu hóa sơ đồ cắt vải bằng thuật toán xếp đa giác bất quy tắc có xoay tự do", "Nesting 2D cho ngành may…", "Heuristic kết hợp No-Fit Polygon…", "Bottom-Left Fill cải tiến cho đa giác lõm".
-- Form đăng ký Google (cần đăng nhập, chưa đọc được): https://docs.google.com/forms/d/e/1FAIpQLSekg__NaeLpvtJDSXkxNv6bWdfmncoLMzfIVsNsVFsn3kN8Kw/viewform
+
+## Form đăng ký Google ("ĐĂNG KÍ IT HACKATHON 2026")
+Link: https://docs.google.com/forms/d/e/1FAIpQLSekg__NaeLpvtJDSXkxNv6bWdfmncoLMzfIVsNsVFsn3kN8Kw/viewform (cần đăng nhập Google; form tạo trong tài khoản International University – VNU HCMC; ghi lại email tài khoản Google khi gửi). Đã đọc cấu trúc trong Orca browser (không gửi gì).
+- Mô tả trên form: tên chính thức **"IT HACKATHON 2026: BEYOND THE LIMITS"**; **26–27/12/2026 (Thứ 7–Chủ nhật)**; **địa điểm: Nhà Văn hóa Sinh viên, Khu đô thị ĐHQG-HCM**; đội 3–5 người; đối tượng: sinh viên đại học/cao đẳng mọi ngành **toàn quốc**; PPJ Group là nhà tài trợ độc quyền. Cơ cấu giải trên form khớp thể lệ (Nhất 15,5tr · Nhì 5,5tr ×2 · Ba 2,5tr ×3 · 3 giải 1,1tr).
+- Các trường phải điền (đều bắt buộc): Tên đội · Họ tên / Email / SĐT / MSSV / Trường–Khoa của **Nhóm trưởng** · **tải lên 1 tệp** "Hồ sơ đăng ký IT Hackathon 2026" (tối đa 100 MB; chính là Mẫu S1 đã điền) · tích xác nhận "nhóm đủ 3–5 thành viên, BTC từ chối hồ sơ không đủ, không ngoại lệ" · tích "đồng ý thể lệ".
+- Form chỉ thu thông tin nhóm trưởng; thông tin các thành viên nằm trong file hồ sơ tải lên.
+- Tài liệu đề/thể lệ của BTC ở link rút gọn https://bit.ly/TaiLieuITHackathon2026 (chưa mở; có thể chứa thêm tài liệu như mẫu khai báo AI/README dataset).
+- Lưu ý bảo mật: bản nháp trên form của user có thể chứa dữ liệu cá nhân của thành viên – KHÔNG ghi vào repo public.
 
 ## Quy ước làm việc với user
 - Trả lời bằng tiếng Việt.
@@ -88,6 +95,7 @@ Gồm: bìa "Hồ sơ đăng ký IT Hackathon 2026" (tên đề tài, thành ph�
 ## Còn thiếu / việc cần làm
 - **Đăng ký trước 20/12/2026 23:59** (form Google ở trên) + điền Hồ sơ Mẫu S1 (cần tên nhóm, tên đề tài VN/EN, thông tin 3–5 thành viên).
 - Cách đo thời gian chạy của checker (BTC sẽ công bố sau).
-- Nội dung form đăng ký Google (cần đăng nhập, chưa đọc được).
+- Mở https://bit.ly/TaiLieuITHackathon2026 (thư mục tài liệu BTC) xem còn file nào ngoài 3 file đã có (cần user cho phép).
+- Địa điểm chính xác/giờ check-in chung kết: dùng Nhà Văn hóa Sinh viên (theo form), chờ BTC xác nhận trên fanpage.
 - Dataset (1000 file `set_000000..999.json` + README) ở repo GitHub miqua2308/ITHackathon; chưa tải về (user dặn không crawl code web).
 - Chưa có code giải; chưa có checker local.
