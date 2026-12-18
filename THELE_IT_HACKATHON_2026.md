@@ -4,6 +4,7 @@
 > Ban hành kèm Kế hoạch 08-KH/ĐTN-CNTT ngày 30/11/2026 của Ban Thường vụ Đoàn Khoa CNTT. Thể lệ đề ngày 02/12/2026, TP. Hồ Chí Minh.
 > Đơn vị ban hành: Ban Chấp hành Đoàn Khoa Công nghệ Thông tin, Trường Đại học Quốc tế (ĐHQG-HCM).
 > Lưu ý: bản gốc còn chỗ trống chưa điền "[Tên trường]" ở phần căn cứ và Điều 2.
+> **Lịch sử đối chiếu:** chép lần đầu khoảng 01:30 ngày 18/12/2026. BTC sửa file lúc 15:53 ngày 18/12/2026; đã đọc lại toàn bộ 16 trang tối 18/12 và chỉ thấy thay đổi ở **Điều 9 khoản 1 và 2** (đã cập nhật bên dưới). Bản gốc nằm trong thư mục Drive "Tài liệu IT Hackathon 2026": https://drive.google.com/drive/folders/1qbiFZDVQR2JTLp1Ldg--HhynToMFABuj
 
 ## Căn cứ pháp lý (tóm tắt)
 Bộ luật Dân sự 91/2015/QH13; Luật Sở hữu trí tuệ 50/2005/QH11 và các luật sửa đổi (có hiệu lực 01/4/2026); Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 (hiệu lực 01/01/2026) + Nghị định 356/2025/NĐ-CP; Nghị định 330/2026/NĐ-CP (xử phạt an ninh mạng, bảo vệ dữ liệu cá nhân); Luật Dữ liệu 60/2024/QH15; Luật Giao dịch điện tử 20/2023/QH15; Luật Trí tuệ nhân tạo 134/2025/QH15 (hiệu lực 01/3/2026); Luật Thuế thu nhập cá nhân 109/2025/QH15 (hiệu lực 01/7/2026); Điều lệ Đoàn TNCS HCM, Điều lệ Hội SVVN, các luật phòng chống tác hại thuốc lá, rượu bia và quy định nội bộ của trường.
@@ -63,8 +64,8 @@ Bộ luật Dân sự 91/2015/QH13; Luật Sở hữu trí tuệ 50/2005/QH11 v�
 | Trao giải & bế mạc | 14:30 27/12/2026 | Công bố kết quả, trao giải |
 
 **Điều 9. Quy định trong 24+ giờ thi (Vòng Chung kết).**
-1. Mọi dòng mã của sản phẩm Chung kết phải viết trong khoảng thời gian 24+ giờ thi. **Sản phẩm Chung kết bắt buộc là sản phẩm kế thừa từ Vòng loại và phát triển thêm**; phần "phát triển thêm" công bố trước khi bắt đầu Chung kết. Đội khởi tạo **kho mã (repository) mới sau thời điểm công bố đề**, cấp quyền đọc cho BTC và **commit thường xuyên (khuyến nghị ít nhất mỗi 02 giờ)** để chứng minh quá trình phát triển.
-2. Được dùng: thư viện, framework, mô hình, API công khai; mã nguồn mở có giấy phép phù hợp; tài nguyên do NTT cung cấp. Mã nguồn có sẵn do chính đội viết trước cuộc thi chỉ được dùng nếu đã công khai trước ngày khai mạc và được khai báo đầy đủ; phần này không được tính điểm tính sáng tạo, kỹ thuật.
+1. **Sản phẩm Vòng Chung kết bắt buộc là sản phẩm kế thừa từ Vòng loại và phát triển thêm.** Mọi dòng mã **phát triển thêm** của sản phẩm dự thi Vòng Chung kết phải được viết trong khoảng thời gian 24+ giờ thi. Phần yêu cầu "phát triển thêm" sẽ được công bố trước khi bắt đầu Vòng Chung kết. Đội khởi tạo **kho mã (repository) mới sau thời điểm công bố đề**, cấp quyền đọc cho BTC và **commit thường xuyên (khuyến nghị ít nhất mỗi 02 giờ)** để chứng minh quá trình phát triển. *(Sửa ngày 18/12/2026: bản trước ghi "mọi dòng mã của sản phẩm Chung kết" phải viết trong 24+ giờ; bản mới chỉ áp dụng cho phần mã phát triển thêm.)*
+2. Được dùng: thư viện, framework, mô hình, API công khai; mã nguồn mở có giấy phép phù hợp; **dataset do NTT cung cấp** *(bản trước ghi "tài nguyên do NTT cung cấp")*. Mã nguồn có sẵn do chính đội viết trước cuộc thi chỉ được dùng nếu đã công khai trước ngày khai mạc và được khai báo đầy đủ; phần này không được tính điểm tính sáng tạo, kỹ thuật.
 3. Không được: nộp sản phẩm đã dự thi ở cuộc thi khác; nhờ người ngoài đội viết mã; can thiệp, phá hoại sản phẩm/hạ tầng của đội khác hoặc BTC; tấn công, dò quét hệ thống không thuộc quyền quản lý của mình.
 4. Cố vấn chỉ góp ý định hướng, không trực tiếp viết mã cho đội thi.
 5. Đội phải có mặt tối thiểu 01 thành viên tại khu vực thi suốt thời gian thi; thí sinh ra, vào khu vực thi phải check-in theo hướng dẫn của BTC.
@@ -253,7 +254,7 @@ Nơi nhận: NTT; thành viên BTC, BGK; đăng tải công khai; lưu VT, BTC. 
 ## Điểm cần lưu ý khi đối chiếu với các tài liệu khác
 - **Lịch gấp:** hạn đăng ký 20/12/2026 23:59; Vòng loại 21/12; công bố danh sách 22/12; Chung kết 26–27/12/2026 (nộp bài trước 11:15 27/12, thuyết trình 13:00).
 - **Vòng loại chấm gì?** Thể lệ ghi BGK "chấm ý tưởng sơ bộ" để chọn tối đa 10 đội. Đề Vòng loại (file 02) lại là bài toán nesting 2D có checker, xếp hạng theo diện tích vải thừa. Hai mô tả khác nhau: nhiều khả năng vòng loại xét cả hồ sơ/đề cương (Mẫu S1) lẫn sản phẩm. Cần hỏi BTC hoặc xem fanpage để biết chính xác tiêu chí vòng loại.
-- **Chung kết:** sản phẩm phải kế thừa từ Vòng loại và phát triển thêm; repo mới tạo sau khi công bố đề, commit thường xuyên (≥ mỗi 2 giờ), cấp quyền đọc cho BTC; tag phiên bản cuối lúc hết giờ.
+- **Chung kết:** sản phẩm phải kế thừa từ Vòng loại và phát triển thêm; chỉ phần mã **phát triển thêm** bắt buộc viết trong 24+ giờ (mã Vòng loại được mang vào, nhưng vẫn nên khai báo là mã có sẵn); repo mới tạo sau khi công bố đề, commit thường xuyên (≥ mỗi 2 giờ), cấp quyền đọc cho BTC; tag phiên bản cuối lúc hết giờ.
 - **Bắt buộc khai báo** công cụ AI, mã nguồn có sẵn và tài nguyên bên thứ ba theo mẫu của BTC (chưa có mẫu trong tay).
 - Nộp bài Chung kết: link repo + README, slide ≤ 12 trang, video demo ≤ 3 phút; thuyết trình 5 phút + hỏi đáp 3 phút.
 - Chưa rõ: nền tảng nộp bài, mẫu khai báo AI, đề phần "phát triển thêm" (công bố trước Chung kết).
