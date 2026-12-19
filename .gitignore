@@ -2,3 +2,5 @@
 ~$*
 # Training dataset: separate git clone of github.com/miqua2308/ITHackathon (re-clone, do not commit)
 dataset/
+# Python cache
+__pycache__/
